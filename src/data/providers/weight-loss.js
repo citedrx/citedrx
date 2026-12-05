@@ -9,7 +9,7 @@ export default {
   methodology: {
     scale: "0-10, 5 factors: Evidence Match (4 pts), Independent Rating (2 pts), Insurance & Support (2 pts), Clinical Support Model (1 pt), Regulatory Standing (1 pt).",
     note: "Evidence Match rewards branded-primary prescribing (the exact product tested in STEP/SURMOUNT/SELECT trials) over compounded, which is not individually FDA-reviewed. Score order is never adjusted for referral payment.",
-    lastReviewed: "November 2026",
+    lastReviewed: "December 2026",
   },
   // The 5 purchase drivers CitedRx treats as primary for this vertical.
   // Keep this list and the per-provider "medication"/"delivery" fields in
