@@ -189,6 +189,78 @@
       "fb_post_id": "1329691640234984_122130418023489075",
       "ig_media_id": "18159650713522352",
       "posted_at": "2026-12-09T23:18:39Z"
+    },
+    {
+      "id": "2026-12-09-news-noom-novo-partnership",
+      "pillar": "news_reaction",
+      "scheduled_for": "2026-12-09",
+      "image_headline": "Noom just partnered with Novo Nordisk",
+      "image_subhead": "A Dec 1 deal expands real Wegovy access",
+      "caption_base": "On December 1, 2026, Noom announced a new collaboration with Novo Nordisk to expand access to Wegovy through its clinician-led platform — a shift toward more branded-primary prescribing.\n\nThat matters because of a gap we've tracked all along: Noom Med scores 7.2/10 and offers both compounded semaglutide and brand-name GLP-1s depending on your plan — but the STEP and SURMOUNT trial evidence only applies directly to the branded plans. A deal that pushes more members toward real Wegovy access is a meaningful shift in the right direction for evidence-match.\n\nWe'll be watching how this changes Noom's standing. Full evidence-tier breakdown in bio.",
+      "hashtags_ig": "#Noom #Wegovy #GLP1 #WeightLossTelehealth #NovoNordisk #TelehealthFacts #CitedRx",
+      "source_url": "https://citedrx.com/weight-loss/",
+      "image_status": "pending",
+      "post_status": "draft"
+    },
+    {
+      "id": "2026-12-09-news-hrt-heart-study",
+      "pillar": "news_reaction",
+      "scheduled_for": "2026-12-09",
+      "image_headline": "New data: HRT and your heart",
+      "image_subhead": "A study this month backs up what the older trials already showed",
+      "caption_base": "New research presented at the American Heart Association's meeting on November 2, 2026 found that current hormone therapy didn't raise the risk of heart attack, stroke, blood clots, or death in middle-aged women — though as a conference presentation, it's preliminary until peer-reviewed.\n\nThat tracks with the actual trial data we've already dug into: the WHI reanalysis found a favorable mortality risk for women who started HRT at ages 50-59, and the KEEPS trial found no increased cardiovascular events in recently-menopausal women on estrogen. The \"HRT causes heart attacks\" fear traces back to one 2002 trial whose average participant was 63 — a decade past when most women actually start.\n\nFull breakdown of what the trials really show — link in bio.",
+      "hashtags_ig": "#HRT #Menopause #HormoneTherapy #WomensHealth #HeartHealth #MenopauseTelehealth #CitedRx",
+      "source_url": "https://citedrx.com/research/menopause/",
+      "image_status": "pending",
+      "post_status": "draft"
+    },
+    {
+      "id": "2026-12-09-news-adhd-dea-rule",
+      "pillar": "news_reaction",
+      "scheduled_for": "2026-12-09",
+      "image_headline": "ADHD telehealth rules just got real",
+      "image_subhead": "DEA's new rule limits who can prescribe stimulants remotely",
+      "caption_base": "On December 2, 2026, the DEA finalized the rule we'd been flagging: stimulant prescribing via telehealth now needs a special \"Advanced\" registration limited to a handful of specialties, including psychiatry — same-day access models without an in-person exam don't get a free pass.\n\nWe already exclude three platforms built on exactly that model — Cerebral, Done, and Klarity Health — from our mental-health scoring entirely, over past DEA investigations (Cerebral: $3.7M settlement; Done: founders criminally convicted Nov 2025) and this exact looming deadline. It's no longer looming.\n\nFull breakdown of who we score, who we exclude, and why — link in bio.",
+      "hashtags_ig": "#ADHD #Telehealth #DEA #MentalHealthTelehealth #TelehealthFacts #CitedRx",
+      "source_url": "https://citedrx.com/mental-health/",
+      "image_status": "pending",
+      "post_status": "draft"
+    },
+    {
+      "id": "2026-12-09-news-ed-compounding-recall",
+      "pillar": "news_reaction",
+      "scheduled_for": "2026-12-09",
+      "image_headline": "The FDA already recalled this combo",
+      "image_subhead": "Compounded ED drugs pulled nationwide in August 2026",
+      "caption_base": "In August 2026, the FDA recalled compounded erectile dysfunction drugs nationwide — a reminder that \"compounded\" and \"FDA-approved\" aren't the same thing, even when the active ingredients are familiar.\n\nWe'd already flagged this exact risk independently: our two lowest-scored ED providers, DirectMax (2.5/10) and OakMax (2.8/10), both compound sildenafil and tadalafil together in one tablet — a combination FDA-approved sildenafil labeling specifically advises against, with zero clinical trial data on the combination itself.\n\nGeneric isn't the problem. Untested compounding is. Full breakdown of all 10 ED providers we track — link in bio.",
+      "hashtags_ig": "#ErectileDysfunction #Sildenafil #Tadalafil #FDA #TelehealthFacts #CompoundedMedication #CitedRx",
+      "source_url": "https://citedrx.com/research/erectile-dysfunction/articles/directmax-review/",
+      "image_status": "pending",
+      "post_status": "draft"
+    },
+    {
+      "id": "2026-12-09-mythbust-informed-consent",
+      "pillar": "mythbust",
+      "scheduled_for": "2026-12-09",
+      "image_headline": "Informed consent isn't a shortcut",
+      "image_subhead": "WPATH validated it as legitimate care in 2022",
+      "caption_base": "A lot of marketing around gender-affirming hormone therapy still treats \"informed consent\" prescribing like a corner-cutting workaround — something you settle for instead of \"real\" care with a therapist's letter.\n\nWPATH's 2022 Standards of Care (Version 8) says otherwise: it explicitly recognizes informed consent, where a clinician reviews your history and you consent after discussing risks and benefits, as a valid model alongside the older referral-letter approach — not a lesser one. Every one of the 6 providers we track uses it.\n\nFull comparison and the guideline-aligned lab-monitoring standard we score against — link in bio.",
+      "hashtags_ig": "#GenderAffirmingCare #TransHealthcare #HRT #InformedConsent #WPATH #TelehealthFacts #CitedRx",
+      "source_url": "https://citedrx.com/gender-affirming-hrt/",
+      "image_status": "pending",
+      "post_status": "draft"
+    },
+    {
+      "id": "2026-12-09-mythbust-sermorelin",
+      "pillar": "mythbust",
+      "scheduled_for": "2026-12-09",
+      "image_headline": "Sermorelin isn't a supplement",
+      "image_subhead": "It's an unapproved compounded peptide, and the FDA is watching",
+      "caption_base": "Sermorelin gets marketed alongside NMN and NR like it's another longevity supplement. It isn't. NMN and NR are OTC, FDA-clear as of Sept 2025. Sermorelin is prescription-only, compounded, with no current Phase III data — its only FDA approval was voluntarily withdrawn in 2008. Since January 2026, FDA guidance has required compounders to document why an approved alternative (tesamorelin) isn't appropriate before prescribing it anyway.\n\nWe score sermorelin clinics on a capped, separate evidence scale for exactly this reason — full breakdown in bio.",
+      "hashtags_ig": "#Sermorelin #Longevity #Peptides #FDA #EvidenceBased #AntiAging #CitedRx",
+      "source_url": "https://citedrx.com/research/longevity/",
+      "image_status": "pending",
+      "post_status": "draft"
     }
   ]
 }
